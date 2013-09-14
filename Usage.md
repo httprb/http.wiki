@@ -6,7 +6,7 @@ And make a GET request:
 
 ```ruby
 >> HTTP.get("http://www.google.com")
-=> "<html><head><meta http-equiv="content-type" content=..."
+=> "<html><head><meta http-equiv=\"content-type\" content=..."
 ```
 
 By default the response body is returned. However, we can obtain an HTTP::Response object by adding `#response` to the end of the request:
