@@ -37,11 +37,9 @@ end
 
 Running the example will return the results as they arrive:
 
-```
 $ ruby parallel_requests_with_celluloid.rb
 *** Got http://www.ruby-lang.org/: #<HTTP/1.1 301 Moved Permanently @headers={"Server"=>"nginx/1.2.1", "Date"=>"Sat, 14 Sep 2013 18:53:24 GMT", "Content-Type"=>"text/html", "Content-Length"=>"184", "Connection"=>"keep-alive", "Location"=>"https://www.ruby-lang.org/"}>
 
 *** Got http://www.rubygems.org/: #<HTTP/1.1 301 Moved Permanently @headers={"Server"=>"nginx", "Date"=>"Sat, 14 Sep 2013 18:53:25 GMT", "Content-Type"=>"text/html;charset=utf-8", "Content-Length"=>"0", "Connection"=>"keep-alive", "Status"=>"301 Moved Permanently", "Location"=>"http://rubygems.org/", "X-Xss-Protection"=>"1; mode=block", "X-Content-Type-Options"=>"nosniff", "X-Frame-Options"=>"SAMEORIGIN", "X-Ua-Compatible"=>["IE=Edge,chrome=1", "IE=Edge,chrome=1"], "Cache-Control"=>"no-cache", "Set-Cookie"=>"remember_token=; path=/; expires=Sun, 14-Sep-2014 18:53:25 GMT; secure", "X-Request-Id"=>"87803e4fd901ee52eb945fc21fdf654a", "X-Runtime"=>"0.003476", "X-Rack-Cache"=>"miss"}>
 
 *** Got http://celluloid.io/: #<HTTP/1.1 200 OK @headers={"Server"=>"GitHub.com", "Date"=>"Sat, 14 Sep 2013 18:53:25 GMT", "Content-Type"=>"text/html", "Connection"=>"keep-alive", "Content-Length"=>"6066", "Last-Modified"=>"Thu, 04 Jul 2013 16:58:34 GMT", "Expires"=>"Sat, 14 Sep 2013 19:03:25 GMT", "Cache-Control"=>"max-age=600", "Vary"=>["Accept-Encoding", "Accept-Encoding"], "Accept-Ranges"=>"bytes"}>
-```
