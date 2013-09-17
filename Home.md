@@ -1,5 +1,5 @@
 * [[Usage]]: basic usage of the gem
-* [[SSL]]: advanced SSL usage information
+* [[SSL]]: use HTTP securely!
 
 Using the Http Gem with Celluloid::IO:
 
