@@ -1,5 +1,3 @@
-The Http Gem: Documentation
-
 * [[Usage]]: basic usage of the gem
 * [[SSL]]: advanced SSL usage information
 
