@@ -1,7 +1,7 @@
 Require the gem in your project:
 
 ```
-require 'http'
+require "http"
 ```
 
 And make a GET request:
