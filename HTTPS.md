@@ -1,6 +1,6 @@
 The HTTP gem supports HTTPS via Ruby's built-in OpenSSL support.
 
-To use client certificates, you can pass in a custom OpenSSL::SSL::SSLContext object containing the certificates you wish to use:
+To use client certificates, you can pass in a custom `OpenSSL::SSL::SSLContext` object containing the certificates you wish to use:
 
 ```ruby
 ctx      = OpenSSL::SSL::SSLContext.new
