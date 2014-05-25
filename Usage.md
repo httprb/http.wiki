@@ -11,7 +11,7 @@ And make a GET request:
 => "<html><head>..."
 ```
 
-The response body is returned. However, we can obtain an HTTP::Response object by removing `#to_s` to the end of the request:
+The response body is returned. However, we can obtain an `HTTP::Response` object by removing `#to_s` to the end of the request:
 
 ```ruby
 >> HTTP.get("http://www.google.com")
