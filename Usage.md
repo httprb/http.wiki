@@ -21,22 +21,22 @@ The response body is returned. However, we can obtain an `HTTP::Response` object
 Making POST requests is simple too. Want to POST a form?
 
 ```ruby
-HTTP.post "http://example.com/resource", :form => { :foo => "42" }
+HTTP.post("http://example.com/resource", :form => { :foo => "42" })
 ```
 Making GET requests with query string parameters is as simple.
 
 ```ruby
-HTTP.get "http://example.com/resource", :params => { :foo => "bar" }
+HTTP.get("http://example.com/resource", :params => { :foo => "bar" })
 ```
 
 Want to POST with a specific body, JSON for instance?
 
 ```ruby
-HTTP.post "http://example.com/resource", :body => JSON.dump(:foo => '42')
+HTTP.post("http://example.com/resource", :body => JSON.dump(:foo => '42'))
 ```
 
 Or have it serialize JSON for you:
 
 ```ruby
-HTTP.post "http://example.com/resource", :json => {:foo => '42'}
+HTTP.post("http://example.com/resource", :json => {:foo => '42'})
 ```
