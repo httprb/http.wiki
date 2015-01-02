@@ -7,7 +7,7 @@ require "http"
 And make a GET request:
 
 ```ruby
->> HTTP.get("http://www.google.com").to_s
+>> HTTP.get("https://www.google.com").to_s
 => "<html><head>..."
 ```
 
