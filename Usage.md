@@ -1,6 +1,6 @@
 Require the gem in your project:
 
-```
+```ruby
 require 'http'
 ```
 
