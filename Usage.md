@@ -40,3 +40,11 @@ Or have it serialize JSON for you:
 ```ruby
 HTTP.post('https://example.com/resource', :json => {:foo => '42'})
 ```
+
+## Errors ##
+
+```ruby
+response = HTTP.get('https://example.com')
+response.code # 200, 404, etc
+response.reason # 'Not Found', 'OK', etc, from server
+```
