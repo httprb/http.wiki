@@ -1,3 +1,5 @@
+*NOTE: Celluloid::IO support was removed in version 1.0 of this gem. We'd like to bring it back, but for now it's gone!*
+
 Want to make multiple requests in parallel like you can with the Typhoeus gem? Want to do it from a single thread? And do you want to avoid callback hell?
 
 You can use Celluloid::IO, an evented programming library for Ruby, to accomplish this by leveraging the HTTP Gem's dependency injection APIs.
