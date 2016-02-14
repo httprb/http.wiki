@@ -40,3 +40,8 @@ HTTP.post("http://examplc.com/resource", :form => {
   :avatar   => HTTP::FormData::File.new("/home/ixit/avatar.png")
 })
 ```
+
+### See also
+
+* [[Making Requests]]
+* [[Response Handling]]
