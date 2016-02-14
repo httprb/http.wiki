@@ -42,3 +42,4 @@ https://github.com/httprb/http/blob/master/lib/http/request.rb
 ### See also
 
 * [[Passing Parameters]]
+* [[Response Handling]]
