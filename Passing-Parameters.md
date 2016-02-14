@@ -22,6 +22,8 @@ The `:body` option allows posting a raw request body:
 HTTP.post("http://example.com/resource", :body => "foo=42&bar=baz")
 ```
 
+Request bodies can be a `String` or any `Enumerable` object.
+
 The `:json` option allows serializing Ruby objects as JSON:
 
 ```ruby
