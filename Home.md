@@ -1,2 +1,2 @@
-* [[Usage]]: basic usage of the gem
+* [[Basic Usage]]: getting started making basic requests
 * [[HTTPS]]: use HTTP securely!
