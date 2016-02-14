@@ -1,6 +1,7 @@
 ### Basic Usage
 
 * [[Making Requests]]: getting started making basic requests
+* [[Passing Parameters]]: send query string arguments, forms, and files in requests
 * [[POST Requests]]: send data to the server, including forms and files
 * [[Headers]]: add headers to your request
   * [[Authorization Header]]: authorize your request using basic auth or bearer tokens
