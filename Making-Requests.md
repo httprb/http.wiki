@@ -24,3 +24,13 @@ Or get the response status code by calling `#code`:
 >> response.code
 => 200
 ```
+
+Many other HTTP methods are available as well:
+
+```ruby
+>> response = HTTP.post('https://restapi.com/objects')
+>> response = HTTP.put('https://restapi.com/put')
+>> response = HTTP.patch('https://restapi.com/put')
+>> response = HTTP.delete('https://restapi.com/put')
+>> response = HTTP.head('https://restapi.com/put')
+```
