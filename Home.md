@@ -1,4 +1,4 @@
-## Basic Usage
+### Basic Usage
 
 * [[Basic Usage]]: getting started making basic requests
 * [[POST Requests]]: send data to the server, including forms and files
@@ -6,7 +6,7 @@
   * [[Authorization Header]]: authorize your request using basic auth or bearer tokens
 * [[Cookies]]: send and receive cookies with requests
 
-# Advanced Features
+### Advanced Features
 
 * [[Persistent Connections (keep-alive)]]: reuse a connection for multiple requests
 * [[Timeouts]]: ensure requests complete in a timely manner
