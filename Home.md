@@ -2,4 +2,5 @@
 * [[POST Requests]]: send data to the server, including forms and files
 * [[Proxy Support]]: send requests through an HTTP(S) proxy
 * [[Headers]]: add headers to your request
+  * [[Authorization Header]]: authorize your request using e.g. bearer credentials
 * [[HTTPS]]: use HTTP securely!
