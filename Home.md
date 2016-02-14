@@ -4,4 +4,5 @@
 * [[Headers]]: add headers to your request
   * [[Authorization Header]]: authorize your request using basic auth or bearer tokens
 * [[Persistent Connections (keep-alive)]]: reuse a connection for multiple requests
+* [[Timeouts]]: ensure requests complete in a timely manner
 * [[HTTPS]]: use HTTP securely!
