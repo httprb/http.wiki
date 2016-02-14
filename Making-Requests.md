@@ -7,13 +7,20 @@ require 'http'
 And make a GET request:
 
 ```ruby
->> HTTP.get('https://www.google.com').to_s
-=> "<html><head>..."
+>> response = HTTP.get('https://www.google.com')
+=> #<HTTP/1.0 200 OK @headers={"Content-Type"=>"text/html; charset=UTF-8", "Date"=>"Fri, ...>
 ```
 
-The response body is returned. However, we can obtain an `HTTP::Response` object by removing `#to_s` to the end of the request:
+We now have a `HTTP::Response` object for the given request. We can obtain the body by calling `#to_s` on it:
 
 ```ruby
->> HTTP.get('https://www.google.com')
-=> #<HTTP/1.0 200 OK @headers={"Content-Type"=>"text/html; charset=UTF-8", "Date"=>"Fri, ...>
+>> response.to_s
+=> "<html><head><meta http-equiv=\"content-type\" content=..."
+```
+
+Or get the response status code by calling `#code`:
+
+```ruby
+>> response.code
+=> 200
 ```
