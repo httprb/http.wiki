@@ -37,4 +37,4 @@ Many other HTTP methods are available as well:
 
 See the `METHODS` constant in `requests.rb` for the full list of supported HTTP methods:
 
-https://github.com/httprb/http/blob/master/lib/http/request.rb#L27
+https://github.com/httprb/http/blob/master/lib/http/request.rb
