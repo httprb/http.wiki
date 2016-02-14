@@ -1,27 +1,36 @@
-Making POST requests is simple too. Want to POST a form?
+#### Query string parameters
 
-```ruby
-HTTP.post("http://example.com/resource", :form => {:foo => "42"})
-```
-Making GET requests with query string parameters is as simple.
+Use the `:params` option to add query string parameters to requests:
 
 ```ruby
 HTTP.get("http://example.com/resource", :params => {:foo => "bar"})
 ```
 
-Want to POST with a specific body, JSON for instance?
+#### Form data
+
+Use the `:form` option to pass data serialized as form encoded:
 
 ```ruby
-HTTP.post("http://example.com/resource", :json => { :foo => "42" })
+HTTP.post("http://example.com/resource", :form => {:foo => "42"})
 ```
 
-Or just a plain body?
+#### Request bodies
+
+The `:body` option allows posting a raw request body:
 
 ```ruby
 HTTP.post("http://example.com/resource", :body => "foo=42&bar=baz")
 ```
 
-Posting a file?
+The `:json` option allows serializing Ruby objects as JSON:
+
+```ruby
+HTTP.post("http://example.com/resource", :json => { :foo => "42" })
+```
+
+#### File uploads (via form data)
+
+To upload files as if form data, construct the form as follows:
 
 ``` ruby
 HTTP.post("http://examplc.com/resource", :form => {
@@ -29,5 +38,3 @@ HTTP.post("http://examplc.com/resource", :form => {
   :avatar   => HTTP::FormData::File.new("/home/ixit/avatar.png")
 })
 ```
-
-It's easy!
