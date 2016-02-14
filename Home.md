@@ -3,4 +3,5 @@
 * [[Proxy Support]]: send requests through an HTTP(S) proxy
 * [[Headers]]: add headers to your request
   * [[Authorization Header]]: authorize your request using basic auth or bearer tokens
+* [[Persistent Connections (keep-alive)]]: reuse a connection for multiple requests
 * [[HTTPS]]: use HTTP securely!
