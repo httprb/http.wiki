@@ -29,4 +29,5 @@ HTTP[:accept => "application/json"]
 
 ### See also
 
+* [[Authorization Header]]
 * [[Cookies]]
