@@ -13,10 +13,14 @@ HTTP.auth("Bearer VGhlIEhUVFAgR2VtLCBST0NLUw")
 # <HTTP::Headers {"Authorization"=>"Bearer VGhlIEhUVFAgR2VtLCBST0NLUw"}>
 ```
 
-And Chain all together!
+And chain all together!
 
 ```ruby
 HTTP.basic_auth(:user => "user", :pass => "pass")
-  .headers("Cookie" => "9wq3w")
   .get("https://example.com")
 ```
+
+### See Also
+
+* [[Headers]]
+* [[Cookies]]
