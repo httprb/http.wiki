@@ -20,4 +20,5 @@ This gem uses the [sparklemotion/http-cookie](https://github.com/sparklemotion/h
 ### See also
 
 * [[Making Requests]]
+* [[Passing Parameters]]
 * [[Response Handling]]
