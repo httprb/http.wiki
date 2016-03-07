@@ -35,9 +35,9 @@ Many other HTTP methods are available as well:
 >> response = HTTP.head('https://restapi.com/put')
 ```
 
-### Supported methods
+### Supported HTTP methods
 
-The following HTTP methods are available:
+The following HTTP methods are available in this library:
 
 #### RFC 2616: Hypertext Transfer Protocol -- HTTP/1.1
 
