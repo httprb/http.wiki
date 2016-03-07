@@ -45,3 +45,4 @@ HTTP.post("http://examplc.com/resource", :form => {
 
 * [[Making Requests]]
 * [[Response Handling]]
+* [[Cookies]]
