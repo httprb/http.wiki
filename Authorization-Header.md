@@ -22,5 +22,6 @@ HTTP.basic_auth(:user => "user", :pass => "pass")
 
 ### See Also
 
+* [[Making Requests]]
 * [[Headers]]
 * [[Cookies]]
