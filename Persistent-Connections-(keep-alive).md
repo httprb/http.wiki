@@ -26,7 +26,7 @@ jokes = HTTP.persistent "http://api.icndb.com" do |http|
 end
 ```
 
-### NOTE: Using persistent requests correctly
+#### NOTE: Using persistent requests correctly
 
 You must consume response before sending next request via persistent connection.
 That means you need to call `#to_s`, `#parse` or `#flush` on response object.
@@ -45,3 +45,7 @@ contents = HTTP.persistent "http://en.wikipedia.org" do |http|
   end
 end
 ```
+
+### See Also
+
+* [[Making Requests]]
