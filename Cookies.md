@@ -8,7 +8,7 @@ response = HTTP.cookies(:session_cookie => "dXNlcl9pZD0xO21hYz1iY2NlYT...").get(
 
 #### Cookie jars between requests
 
-This gem uses the [sparklemotion/http-cookie](https://github.com/sparklemotion/http-cookie) library to provide an `HTTP::CookieJar` class. To obtain the cookie jar for a given response, call the `#cookies` method:
+This gem uses the [sparklemotion/http-cookie](https://github.com/sparklemotion/http-cookie) library to provide a `HTTP::CookieJar` class. To obtain the cookie jar for a given response, call the `#cookies` method:
 
 ```ruby
 >> response = HTTP.get("https://www.google.com")
