@@ -16,3 +16,8 @@ This gem uses the [sparklemotion/http-cookie](https://github.com/sparklemotion/h
 >> response.cookies
  => #<HTTP::CookieJar:0x007fe48c245a40 @jar={"google.com"=>{"/"=>{"NID"=>#<HTTP::Cookie:name="NID", value="77=MhhSY6nnIUwA[...]">>
 ```
+
+### See also
+
+* [Making requests]
+* [Response handling]
