@@ -35,6 +35,47 @@ Many other HTTP methods are available as well:
 >> response = HTTP.head('https://restapi.com/put')
 ```
 
+### Supported methods
+
+The following HTTP methods are available:
+
+#### RFC 2616: Hypertext Transfer Protocol -- HTTP/1.1
+
+* `#options`
+* `#get`
+* `#head`
+* `#post`
+* `#put`
+* `#delete`
+* `#trace`
+* `#connect`
+
+#### RFC 2518: HTTP Extensions for Distributed Authoring -- WEBDAV
+
+* `#propfind`
+* `#proppatch`
+* `#mkcol`
+* `#copy`
+* `#move`
+* `#lock`
+* `#unlock`
+
+#### RFC 3648: WebDAV Ordered Collections Protocol
+
+* `#orderpatch`
+
+#### RFC 3744: WebDAV Access Control Protocol
+
+* `#acl`
+
+#### draft-dusseault-http-patch: PATCH Method for HTTP
+
+* `#patch`
+
+#### draft-reschke-webdav-search: WebDAV Search
+
+* `#search`
+
 See the `METHODS` constant in `requests.rb` for the full list of supported HTTP methods:
 
 https://github.com/httprb/http/blob/master/lib/http/request.rb
