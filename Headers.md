@@ -26,3 +26,7 @@ Shorter alias exists for `HTTP.headers`:
 HTTP[:accept => "application/json"]
   .get("https://github.com/httprb/http/commit/HEAD")
 ```
+
+### See also
+
+* [[Cookies]]
