@@ -40,8 +40,8 @@ make sure response was flushed and then use response object itself, or use
 
 ``` ruby
 contents = HTTP.persistent "http://en.wikipedia.org" do |http|
-  %w(Hypertext_Transfer_Protocol Git GitHub Linux Hurd).map do
-    http.get("/wiki/#{target}").flush
+  %w(Hypertext_Transfer_Protocol Git GitHub Linux Hurd).map do |page|
+    http.get("/wiki/#{page}").flush
   end
 end
 ```
