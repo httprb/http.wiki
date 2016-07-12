@@ -3,7 +3,8 @@
 The `HTTP.cookies` option can be used to configure cookies for a given request:
 
 ```ruby
-response = HTTP.cookies(:session_cookie => "dXNlcl9pZD0xO21hYz1iY2NlYT...").get("https://www.example.com")
+response = HTTP.cookies(:session_cookie => "dXNlcl9pZD0xO21hYz1iY2NlYT...")
+               .get("https://www.example.com")
 ```
 
 #### Cookie jars between requests
