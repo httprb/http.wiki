@@ -11,7 +11,9 @@ If you would like to open a thread-safe connection pool, we would recommend you 
 require "http"
 require "connection_pool"
 
-pool = ConnectionPool.new(size: 5, timeout: 5) { HTTP.persistent("https://github.com") }
+pool = ConnectionPool.new(size: 5, timeout: 5) do
+  HTTP.persistent("https://github.com")
+end
 
 responses = %w(/ruby /httprb /sparklemotion).map do |path|
   Thread.new do
