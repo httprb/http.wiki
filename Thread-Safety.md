@@ -5,7 +5,7 @@ Thread safety comes into play when you:
 * [[Make an HTTP request|Making Requests]]
 * Open a [[persistent connection|Persistent Connections (keep alive)]] with `HTTP.persistent`
 
-If you would like to open a thread-safe connection pool, we would recommend you use [[persistent connections|Persistent Connections (keep alive)]] and a third party connection pool gem, such as [connection_pool](https://github.com/mperham/connection_pool), e.g.:
+If you would like to open a thread-safe connection pool, we would recommend you use [[persistent connections|Persistent Connections (keep alive)]] and a third party connection pool gem, such as [connection_pool](https://github.com/mperham/connection_pool):
 
 ```ruby
 require "http"
