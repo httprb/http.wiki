@@ -1,0 +1,12 @@
+This gem provides no explicit mechanisms for thread-safe operation. That said, this gem actively avoids all global state, preferring to use an API built on immutable context objects which *can* be safely shared across threads.
+
+Thread safety comes into play when you:
+
+* [[Make an HTTP request|Making Requests]]
+* Open a [[persistent connection|Persistent Connections (keep alive)]] with `HTTP.persistent`
+
+If you would like to open a thread-safe connection pool, we would recommend you use [[persistent connections|Persistent Connections (keep alive)]] and a third party connection pool gem, such as [connection_pool](https://github.com/mperham/connection_pool).
+
+Unlike almost every other Ruby HTTP client (except native libraries like curl and EventMachine-based ones), this gem uses an asynchronous timeout backend which does *not* use the thread-unsafe `timeout.rb` library (except to timeout DNS resolution). This means (for the most part) this gem provides advanced thread-safe timeout support which is not commonly found in other Ruby HTTP libraries, including `Net::HTTP` and all of its wrappers/derivatives.
+
+(NOTE: this gem previously supported Celluloid::IO, but that support was removed to add the current timeout backend. It may be added back in a future version)
