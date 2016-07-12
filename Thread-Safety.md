@@ -15,6 +15,7 @@ pool = ConnectionPool.new(size: 5, timeout: 5) do
   HTTP.persistent("https://github.com")
 end
 
+# Fetch multiple paths concurrently
 responses = %w(/ruby /httprb /sparklemotion).map do |path|
   Thread.new do
     pool.with { |conn| conn.get(path).to_s }
