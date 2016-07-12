@@ -13,3 +13,4 @@
 * [[Timeouts]]: ensure requests complete in a timely manner
 * [[HTTPS]]: use HTTP securely!
 * [[Proxy Support]]: send requests through an HTTP(S) proxy
+* [[Thread Safety]]: notes on multithreaded operation
