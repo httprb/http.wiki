@@ -10,7 +10,7 @@ There are several methods of interest we can call on the response (see also the 
 * **#body**: (returns `HTTP::Response::Body`) an object representing the body. Can be used for streaming
 * **#code**: (returns `Fixnum`) the HTTP status code of the response
 * **#content_type**: (returns `HTTP::ContentType`) the content type of the response
-* **#cookies**: (returns `HTTP::CookieJar`) a cookie jar containing all of the response cookies for a request
+* **#cookies**: (returns `[HTTP::CookieJar](https://github.com/sparklemotion/http-cookie)`) a cookie jar containing all of the response cookies for a request
 * **#flush**: (returns `self`) reads and discards the response body. Useful for persistent connections
 * **#parse**: (return value depends on MIME type) parse the body using a parser defined for the `#content_type`
 * **#to_s**: (returns `String`) quickly obtain the response body as a string
