@@ -1,4 +1,4 @@
-### Basic Usage
+## Basic Usage
 
 * [[Making Requests]]: getting started making basic requests
 * [[Passing Parameters]]: send query string arguments, bodies, forms, and files in requests
@@ -7,7 +7,7 @@
   * [[Authorization Header]]: authorize your request using basic auth or bearer tokens
 * [[Cookies]]: send and receive cookies with requests
 
-### Advanced Features
+## Advanced Features
 
 * [[Persistent Connections (keep-alive)]]: reuse a connection for multiple requests
 * [[Timeouts]]: ensure requests complete in a timely manner
