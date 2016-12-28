@@ -6,11 +6,11 @@
 * [[Headers]]: add headers to your request
   * [[Authorization Header]]: authorize your request using basic auth or bearer tokens
 * [[Cookies]]: send and receive cookies with requests
+* [[HTTPS]]: use HTTP securely!
 
 ## Advanced Features
 
 * [[Persistent Connections (keep-alive)]]: reuse a connection for multiple requests
 * [[Timeouts]]: ensure requests complete in a timely manner
-* [[HTTPS]]: use HTTP securely!
 * [[Proxy Support]]: send requests through an HTTP(S) proxy
 * [[Thread Safety]]: notes on multithreaded operation
