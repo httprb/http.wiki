@@ -7,6 +7,7 @@
   * [[Authorization Header]]: authorize your request using basic auth or bearer tokens
 * [[Cookies]]: send and receive cookies with requests
 * [[HTTPS]]: use HTTP securely!
+* [[Redirects]]: automatically follow redirects
 
 ## Advanced Features
 
