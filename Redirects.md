@@ -1,4 +1,4 @@
-### Automatically following redirects
+#### Automatically following redirects
 
 The `HTTP.follow` option can be used for automatically following redirects:
 
@@ -7,7 +7,7 @@ response = HTTP.follow
                .get("https://example.com")
 ```
 
-### Limiting number of redirects
+#### Limiting number of redirects
 
 A maximum of 5 subsequent redirects will be allowed by default (anything more
 will raise a `HTTP::Redirector::TooManyRedirectsError`), but you can change the
@@ -18,7 +18,7 @@ response = HTTP.follow(max_hops: 3)
                .get("https://example.com")
 ```
 
-### Unsafe redirects
+#### Unsafe redirects
 
 If a POST, PUT or DELETE request returns a 300, 301 or 302 redirect response,
 it won't be followed by default and `HTTP::StateError` will be raised. You can
