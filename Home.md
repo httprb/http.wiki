@@ -15,4 +15,4 @@
 * [[Timeouts]]: ensure requests complete in a timely manner
 * [[Proxy Support]]: send requests through an HTTP(S) proxy
 * [[Thread Safety]]: notes on multithreaded operation
-* [[Compression]]: compress and decompress sent and received content
+* [[Compression]]: compress and decompress sent and received data
