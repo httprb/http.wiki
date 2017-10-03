@@ -22,7 +22,7 @@ The `:body` option allows posting a raw request body:
 HTTP.post("http://example.com/resource", :body => "foo=42&bar=baz")
 ```
 
-Request bodies can be a `String` or any `Enumerable` object. `Enumerable` objects can be used for streaming request bodies.
+Request bodies can be `String`, `Enumerable` or IO-like object. `Enumerable` and IO-like objects can be used for streaming request bodies. 
 
 The `:json` option allows serializing Ruby objects as JSON:
 
@@ -32,13 +32,21 @@ HTTP.post("http://example.com/resource", :json => { :foo => "42" })
 
 #### File uploads (via form data)
 
-To upload files as if form data, construct the form as follows:
+To upload files in multipart format, construct the form as follows:
 
 ``` ruby
-HTTP.post("http://examplc.com/resource", :form => {
+HTTP.post("http://example.com/resource", :form => {
   :username => "ixti",
   :avatar   => HTTP::FormData::File.new("/home/ixit/avatar.png")
 })
+```
+
+#### File uploads (raw)
+
+To upload files in raw format, pass the file as the request body:
+
+``` ruby
+HTTP.post("http://example.com/resource", body: File.open("/home/ixit/avatar.png"))
 ```
 
 ### See also
