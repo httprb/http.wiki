@@ -20,7 +20,6 @@ Here is how to create an `OpenSSL::SSL::SSLContext` with certificate verificatio
 
 ```ruby
 ctx = OpenSSL::SSL::SSLContext.new
-# ...
 ctx.verify_mode = OpenSSL::SSL::VERIFY_NONE
 
 HTTP.get("https://www.google.com", :ssl_context => ctx)
