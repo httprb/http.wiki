@@ -14,3 +14,27 @@ There are several methods of interest we can call on the response (see also the 
 * **#flush**: (returns `self`) reads and discards the response body. Useful for persistent connections
 * **#parse**: (return value depends on MIME type) parse the body using a parser defined for the `#content_type`
 * **#to_s**: (returns `String`) quickly obtain the response body as a string
+
+## Body
+
+We can read the response body into a string by calling `#to_s`:
+
+```ruby
+>> response.body.to_s
+=> "<!doctype html>..."
+```
+
+We can also stream it with `#each`:
+
+```ruby
+>> response.body.each { |chunk| ... }
+```
+
+or with `#readpartial`:
+
+```ruby
+>> response.body.readpartial
+=> "...first chunk..."
+>> response.body.readpartial
+=> "...next chunk..."
+```
