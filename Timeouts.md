@@ -7,7 +7,7 @@ Per operation timeouts are what `Net::HTTP` and the majority of HTTP clients do:
 HTTP.timeout(:per_operation, :write => 2, :connect => 5, :read => 10)
   .get "http://example.com"
 
-# For convinience, you can omit timeout type in this case. So following has
+# For convenience, you can omit timeout type in this case. So following has
 # same result as the above:
 
 HTTP.timeout(:write => 2, :connect => 5, :read => 10).get "http://example.com"
