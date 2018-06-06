@@ -7,7 +7,7 @@ To use client certificates, you can pass in a custom `OpenSSL::SSL::SSLContext` 
 ```ruby
 HTTP.get("https://www.google.com", ssl_context: OpenSSL::SSL::SSLContext.new.tap do |ctx|
   ctx.set_params(
-    cert: OpenSSL::X509::Certificate.new(File.read("client.crt"))
+    cert: OpenSSL::X509::Certificate.new(File.read("client.crt")),
     key:  OpenSSL::PKey::RSA.new(File.read("client.key"))
   )
 end)
