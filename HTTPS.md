@@ -15,7 +15,9 @@ end)
 
 ## Disabling Certificate Verification (i.e. INSECURE USAGE)
 
-This section describes how to turn off HTTPS security while still pretending to use HTTPS. Please do *NOT* do this. With certificate verification disabled, HTTPS provides **NO SECURITY**. We include this information in our documentation extremely reluctantly, after having been asked about it repeatedly. We do so only because we'd rather have a single, easy-to-grep-for pattern for locating instances where security has been explicitly disabled, and furthermore use one people are already looking for, i.e. `VERIFY_NONE`.
+This section describes how to turn off HTTPS security while still pretending to use HTTPS. Please do *NOT* do this. With certificate verification disabled, HTTPS provides **NO SECURITY**. We include this information in our documentation extremely reluctantly, after having been asked about it repeatedly.
+
+We do so only because we'd rather have a single, easy-to-grep-for pattern for locating instances where security has been explicitly disabled, and furthermore use one people are already looking for, i.e. `VERIFY_NONE`.
 
 Here is how to create an `OpenSSL::SSL::SSLContext` with certificate verification disabled and pass it to a request method:
 
