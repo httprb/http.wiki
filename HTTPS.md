@@ -5,13 +5,12 @@ The HTTP gem supports HTTPS via Ruby's built-in OpenSSL module. Unlike certain o
 To use client certificates, you can pass in a custom `OpenSSL::SSL::SSLContext` object containing the certificates you wish to use:
 
 ```ruby
-ctx = OpenSSL::SSL::SSLContext.new
-ctx.set_params(
-  cert: OpenSSL::X509::Certificate.new(File.read("client.crt"))
-  key:  OpenSSL::PKey::RSA.new(File.read("client.key"))
-)
-
-HTTP.get("https://www.google.com", :ssl_context => ctx)
+HTTP.get("https://www.google.com", ssl_context: OpenSSL::SSL::SSLContext.new.tap do |ctx|
+  ctx.set_params(
+    cert: OpenSSL::X509::Certificate.new(File.read("client.crt"))
+    key:  OpenSSL::PKey::RSA.new(File.read("client.key"))
+  )
+end)
 ```
 
 ## Disabling Certificate Verification (i.e. INSECURE USAGE)
