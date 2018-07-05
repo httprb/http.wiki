@@ -17,7 +17,7 @@ Global timeouts let you set an upper bound of how long a request can take,
 without having to rely on `Timeout.timeout`:
 
 ``` ruby
-HTTP.timeout(:global, :write => 1, :connect => 1, :read => 1)
+HTTP.timeout(3)
   .get "http://example.com"
 ```
 
