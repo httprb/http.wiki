@@ -29,3 +29,13 @@ case the GET verb will be used for that redirect.
 response = HTTP.follow(strict: false)
                .get("https://example.com")
 ```
+
+#### Final URL
+
+The final URL can be found with the `uri` method
+
+```rb
+response = HTTP.follow.get("https://httpbin.org/redirect-to", params: { url: "https://httpbin.org/get" })
+response.uri.to_s
+=> "https://httpbin.org/get"
+```
