@@ -4,21 +4,14 @@ By default, the HTTP gem does not enforce timeout on a request. You can enable p
 Per operation timeouts are what `Net::HTTP` and the majority of HTTP clients do:
 
 ``` ruby
-HTTP.timeout(:per_operation, :write => 2, :connect => 5, :read => 10)
-  .get "http://example.com"
-
-# For convenience, you can omit timeout type in this case. So following has
-# same result as the above:
-
-HTTP.timeout(:write => 2, :connect => 5, :read => 10).get "http://example.com"
+HTTP.timeout(connect: 5, write: 2, read: 10).get "http://example.com"
 ```
 
 Global timeouts let you set an upper bound of how long a request can take,
 without having to rely on `Timeout.timeout`:
 
 ``` ruby
-HTTP.timeout(:global, :write => 1, :connect => 1, :read => 1)
-  .get "http://example.com"
+HTTP.timeout(3).get "http://example.com"
 ```
 
 Uses a timeout of 3 seconds, for the entire `get` call.
