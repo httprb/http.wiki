@@ -23,6 +23,4 @@ responses = %w(/ruby /httprb /sparklemotion).map do |path|
 end
 ```
 
-Unlike almost every other Ruby HTTP client (except native libraries like curl and EventMachine-based ones), this gem uses an asynchronous timeout backend which does *not* use the [thread-unsafe](https://headius.blogspot.com/2008/02/rubys-threadraise-threadkill-timeoutrb.html) `timeout.rb` library (except for DNS resolution, which can't be avoided without bypassing the system resolver). This means (except for the aforementioned DNS timeout usage) this gem provides advanced timeout.rb-free thread-safe timeout support which is not commonly found in other Ruby HTTP libraries, including `Net::HTTP` and all of its wrappers/derivatives.
-
 (NOTE: this gem previously supported [Celluloid::IO](https://github.com/celluloid/celluloid-io), but that support was removed to add the current timeout backend. It may be added back in a future version)
