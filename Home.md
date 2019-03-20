@@ -16,3 +16,4 @@
 * [[Proxy Support]]: send requests through an HTTP(S) proxy
 * [[Thread Safety]]: notes on multithreaded operation
 * [[Compression]]: compress and decompress sent and received data
+* [[Logging & Instrumentation]]: measure and debug requests being made
