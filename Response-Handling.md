@@ -9,6 +9,7 @@ There are several methods of interest we can call on the response (see also the 
 
 * **#body**: (returns `HTTP::Response::Body`) an object representing the body. Can be used for streaming
 * **#code**: (returns `Fixnum`) the HTTP status code of the response
+* **#status**: (returns `HTTP::Response::Status`) an object representing the status of the respnse
 * **#content_type**: (returns `HTTP::ContentType`) the content type of the response
 * **#cookies**: (returns `HTTP::CookieJar`) a cookie jar containing all of the response cookies for a request
 * **#flush**: (returns `self`) reads and discards the response body. Useful for persistent connections
@@ -37,4 +38,13 @@ or with `#readpartial`:
 => "...first chunk..."
 >> response.body.readpartial
 => "...next chunk..."
+```
+
+## Status
+
+```ruby
+response.status.success? # 2XX
+response.status.client_error? # 4XX
+response.status.server_error? # 5XX
+# etc.
 ```
