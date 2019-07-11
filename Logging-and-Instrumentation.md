@@ -18,18 +18,18 @@ Logging at the DEBUG level will log the full request & response headers and bodi
 For more advanced logging, or instrumentation in general, `use` the Instrumentation feature. It expects an ActiveSupport::Notifications-compatible instrumenter.
 
 ```ruby
-ActiveSupport::Notifications.subscribe "request.http", -> (name, started, finished, id, payload) do
-  puts "%0.2fms %s %s" % [finished - started, payload[:request].uri, payload[:response].status]
+ActiveSupport::Notifications.subscribe('start_request.http') do |name, start, finish, id, payload|
+  pp :name => name, :start => start.to_f, :finish => finish.to_f, :id => id, :payload => payload
 end
 
-http = HTTP.use(:instrumentation, instrumenter: ActiveSupport::Notifications)
+http = HTTP.use(instrumentation: { instrumenter: ActiveSupport::Notifications.instrumenter })
 http.get("https://httpbin.org/get")
-# => 0.34ms https://httpbin.org/get 200
+# => {name: .., start: .., finish: .., id: .., payload: ..}
 ```
 
 You can customize the "namespace" used by the instrumenter:
 
 ```
-HTTP.use(:instrumentation, instrumenter: ActiveSupport::Notifications, namespace: "my_http")
+HTTP.use(instrumentation: { instrumenter: ActiveSupport::Notifications.instrumenter, namespace: "my_http" })
 # Will emits a "request.my_http" event on requests.
 ```
