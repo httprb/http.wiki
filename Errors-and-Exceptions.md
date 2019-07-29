@@ -1,3 +1,3 @@
-If request was sent and response received, there will be no exception regardless of response HTTP status. So the only exceptions you might expect are really bad things.
+If a request was sent and response has been received, there will be no exception regardless of response HTTP status. So the only exceptions you might expect are really bad things.
 
 To catch bad things that occurred during connection/request/response stages you might rescue from [`HTTP::Error`](https://github.com/httprb/http/blob/master/lib/http/errors.rb#L5) or any of the errors from the list in [http/errors.rb](https://github.com/httprb/http/blob/master/lib/http/errors.rb). Any other exceptions that might be raised are basically unrecoverable runtime errors (e.g. wrong arguments/types).
