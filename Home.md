@@ -17,3 +17,4 @@
 * [[Thread Safety]]: notes on multithreaded operation
 * [[Compression]]: compress and decompress sent and received data
 * [[Logging and Instrumentation]]: measure and debug requests being made
+* [[Errors and Exceptions]]: what will cause errors, what you find in a response
