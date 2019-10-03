@@ -16,11 +16,12 @@ pool = ConnectionPool.new(size: 5, timeout: 5) do
 end
 
 # Fetch multiple paths concurrently
-responses = %w(/ruby /httprb /sparklemotion).map do |path|
+threads = %w(/ruby /httprb /sparklemotion).map do |path|
   Thread.new do
     pool.with { |conn| conn.get(path).to_s }
-  end.value
+  end
 end
+responses = threads.map(&:value)
 ```
 
 (NOTE: this gem previously supported [Celluloid::IO](https://github.com/celluloid/celluloid-io), but that support was removed to add the current timeout backend. It may be added back in a future version)
