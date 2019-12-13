@@ -4,7 +4,7 @@ To write requests and responses to a logger, `use` the Logging feature:
 
 ```ruby
 logger = Logger.new(STDOUT)
-http = HTTP.use(logging: {logger: Logger.new(STDOUT)})
+http = HTTP.use(logging: {logger: logger})
 
 http.get("https://httpbin.org/get")
 # I, [2018-08-16T16:33:58.261195 #1538]  INFO -- : > GET https://httpbin.org/get
