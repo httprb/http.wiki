@@ -35,6 +35,19 @@ Many other HTTP methods are available as well:
 >> response = HTTP.head('https://restapi.com/put')
 ```
 
+
+### TLS/SSL options
+
+TLS/SSL options are passed using the :ssl key in options, for example
+
+    HTTP.post("...",
+              ssl: {verify_mode: OpenSSL::SSL::VERIFY_PEER,
+                    ca_file: "/usr/local/etc/trusted-certificates.pem"})
+
+See [OpenSSL::SSL::SSLContext](https://ruby-doc.org/stdlib-2.5.1/libdoc/openssl/rdoc/OpenSSL/SSL/SSLContext.html)
+for more information.
+
+
 ### Supported HTTP methods
 
 The following HTTP methods are available in this library:
