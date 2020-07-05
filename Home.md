@@ -17,4 +17,5 @@
 * [[Thread Safety]]: notes on multithreaded operation
 * [[Compression]]: compress and decompress sent and received data
 * [[Logging and Instrumentation]]: measure and debug requests being made
+* [[Disabling URI Normalization]]: in case you encountered with 404 NotFound error despite perfectly sure the URI was correct
 * [[Errors and Exceptions]]: what will cause errors, what you find in a response
