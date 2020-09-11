@@ -13,6 +13,16 @@ http.get("https://httpbin.org/get")
 
 Logging at the DEBUG level will log the full request & response headers and bodies.
 
+To enable it for all requests by default use default_options
+
+```ruby
+HTTP.default_options = HTTP::Options.new(features: {
+                                           logging: {
+                                             logger: Logger.new(STDOUT)
+                                           }
+                                         })
+```
+
 # Instrumentation
 
 For more advanced logging, or instrumentation in general, `use` the Instrumentation feature. It expects an ActiveSupport::Notifications-compatible instrumenter.
