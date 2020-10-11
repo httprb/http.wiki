@@ -34,7 +34,7 @@ In the example above we used `http.get("/jokes/random").to_s` to get response
 bodies. That works perfectly fine, because `#to_s` reads off the response.
 
 Sometimes you don't need response body, or need whole response object to
-access it's status, headers etc instead. You can either call `#to_s` to
+access its status, headers etc instead. You can either call `#to_s` to
 make sure response was flushed and then use response object itself, or use
 `#flush` (syntax sugar for `#tap(&:to_s)` that will do that for you:
 
