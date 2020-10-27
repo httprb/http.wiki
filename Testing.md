@@ -4,5 +4,5 @@ The following page describes some testing best practices which could be utilised
 
 ### Webmock
 
-A webmock adapter exists for this library. Please see the source code [here](https://github.com/bblimke/webmock/tree/master/lib/webmock/http_lib_adapters/http_rb) or alternatively refer to the webmock documentation.
+A webmock adapter exists for this library. Please see the source code [here](https://github.com/bblimke/webmock/tree/master/lib/webmock/http_lib_adapters/http_rb) or alternatively refer to the [webmock documentation](https://github.com/bblimke/webmock).
 
