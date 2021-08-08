@@ -11,7 +11,7 @@ to
 ~~~ruby
 ::HTTP.use({
   normalize_uri: {
-    normalizer: lambda(&:itself),
+    normalizer: ->(uri) { HTTP::URI.parse(uri) },
   },
 }).get(
   'https://th.wiktionary.org/wiki/%E0%B8%84%E0%B8%B3'
