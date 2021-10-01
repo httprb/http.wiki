@@ -43,3 +43,17 @@ You can customize the "namespace" used by the instrumenter:
 HTTP.use(instrumentation: { instrumenter: ActiveSupport::Notifications.instrumenter, namespace: "my_http" })
 # Will emits a "request.my_http" event on requests.
 ```
+
+# Custom implementations
+
+http.rb also supports defining custom features.
+
+In order to register your own custom feature implementation, implement `HTTP::Feature`, and then register it with the HTTP library:
+```ruby
+HTTP::Options.register_feature(:my_feature, MyFeature)
+```
+
+You can then use it on a client via:
+```ruby
+http = HTTP.use(my_feature)
+```
