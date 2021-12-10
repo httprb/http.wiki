@@ -43,8 +43,9 @@ or with `#readpartial`:
 ## Status
 
 ```ruby
+response.status.informational? # 1xx
 response.status.success? # 2XX
+response.status.redirect? # 3xx
 response.status.client_error? # 4XX
 response.status.server_error? # 5XX
-# etc.
 ```
