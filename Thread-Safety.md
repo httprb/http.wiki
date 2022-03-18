@@ -1,3 +1,5 @@
+**Warning:** Check https://github.com/httprb/http/issues/558 for thread safety. As of March 2022, **HTTP is not thread safe**.
+
 This gem provides no explicit mechanisms for thread-safe operation. That said, this gem actively avoids all global state, preferring to use an API built on immutable context objects which *can* be safely shared across threads.
 
 Thread safety comes into play when you:
