@@ -51,5 +51,6 @@ response.status.server_error? # 5XX
 ```
 ```ruby
 response.status #=> eg 500
+response.status.reason #=> eg "Internal Server Error"
 response.status.to_s #=> eg "500 Internal Server Error"
 ```
