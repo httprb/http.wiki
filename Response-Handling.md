@@ -49,3 +49,7 @@ response.status.redirect? # 3xx
 response.status.client_error? # 4XX
 response.status.server_error? # 5XX
 ```
+```ruby
+response.status #=> eg 500
+response.status.to_s #=> eg "500 Internal Server Error"
+```
