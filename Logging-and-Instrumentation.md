@@ -55,5 +55,5 @@ HTTP::Options.register_feature(:my_feature, MyFeature)
 
 You can then use it on a client via:
 ```ruby
-http = HTTP.use(my_feature)
+http = HTTP.use(:my_feature)
 ```
