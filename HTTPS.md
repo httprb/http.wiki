@@ -13,6 +13,28 @@ HTTP.get("https://example.com", ssl_context: OpenSSL::SSL::SSLContext.new.tap do
 end)
 ```
 
+### Handling Multiple Certificates in a PEM File
+
+If your PEM file contains multiple certificates (e.g., root and intermediate certificates), you need to separate them to set up a correct SSL context:
+
+```ruby
+bundle = File.read("path_to_your_fullchain.pem")
+certificate_content_regex = /-----BEGIN CERTIFICATE-----(?:.|\n)+?-----END CERTIFICATE-----/
+certs = bundle.scan(certificate_content_regex).map { OpenSSL::X509::Certificate.new(_1) }
+
+ssl_context = OpenSSL::SSL::SSLContext.new.tap do |ctx|
+  ctx.set_params(
+    cert: certs.shift,  # The root certificate
+    key:  OpenSSL::PKey::RSA.new(File.read("path_to_your_private_key.pem")),
+    extra_chain_cert: certs  # The intermediate certificates
+  )
+end
+
+HTTP.get("https://example.com", ssl_context: ssl_context)
+```
+
+This ensures that the full certificate chain is presented during the SSL/TLS handshake, meeting the requirements of some servers.
+
 ## Disabling Certificate Verification (i.e. INSECURE USAGE)
 
 This section describes how to turn off HTTPS security while still pretending to use HTTPS. Please do *NOT* do this. With certificate verification disabled, HTTPS provides **NO SECURITY**. We include this information in our documentation extremely reluctantly, after having been asked about it repeatedly.
