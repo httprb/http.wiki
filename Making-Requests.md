@@ -81,7 +81,11 @@ The following HTTP methods are available in this library:
 
 * `#acl`
 
-#### draft-dusseault-http-patch: PATCH Method for HTTP
+#### RFC 6352: vCard Extensions to WebDAV -- CardDAV
+
+* `#report`
+
+#### RFC 5789: PATCH Method for HTTP
 
 * `#patch`
 
@@ -89,9 +93,13 @@ The following HTTP methods are available in this library:
 
 * `#search`
 
+#### RFC 4791: Calendaring Extensions to WebDAV -- CalDAV
+
+* `#mkcalendar`
+
 See the `METHODS` constant in `requests.rb` for the full list of supported HTTP methods:
 
-https://github.com/httprb/http/blob/master/lib/http/request.rb
+https://github.com/httprb/http/blob/main/lib/http/request.rb
 
 ### See also
 
